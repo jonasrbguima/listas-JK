@@ -1,0 +1,17 @@
+{
+  "name": "Rádios CASA JK",
+  "radios": [
+    {
+      "name": "Rádio Demo Lo-Fi",
+      "group": "Rádios Lo-Fi",
+      "logo": "",
+      "url": "https://streams.ilovemusic.de/iloveradio17.mp3"
+    },
+    {
+      "name": "Rádio Demo Hits",
+      "group": "Rádios Pop",
+      "logo": "",
+      "url": "https://streams.ilovemusic.de/iloveradio1.mp3"
+    }
+  ]
+}

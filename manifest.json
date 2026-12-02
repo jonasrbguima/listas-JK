@@ -1,0 +1,23 @@
+{
+  "id": "br.casajk.addon.exemplo",
+  "version": "1.0.0",
+  "name": "CASA JK Addon Exemplo",
+  "description": "Modelo de manifesto compatível com o padrão de addons HTTP Stremio no CASA JK.",
+  "resources": [
+    "catalog",
+    "meta",
+    "stream"
+  ],
+  "types": [
+    "movie",
+    "series",
+    "tv"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "casajk_filmes",
+      "name": "Filmes CASA JK"
+    }
+  ]
+}

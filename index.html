@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CASA JK — Portal de Listas</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0B0B0B;
+      color: #FFFFFF;
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+    .card {
+      max-width: 720px;
+      width: 100%;
+      background: #141414;
+      border: 1px solid #303030;
+      border-radius: 16px;
+      padding: 28px;
+    }
+    .badge {
+      display: inline-block;
+      background: #B20710;
+      color: #FFFFFF;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      letter-spacing: 0.06em;
+    }
+    h1 { margin: 14px 0 8px; font-size: 28px; }
+    p { color: #B3B3B3; line-height: 1.5; }
+    .list { margin-top: 22px; display: grid; gap: 12px; }
+    a.item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #202020;
+      border: 1px solid #303030;
+      color: #FFFFFF;
+      text-decoration: none;
+      padding: 14px 18px;
+      border-radius: 12px;
+      font-weight: 600;
+    }
+    a.item:hover { border-color: #B20710; }
+    .tag { color: #FF4B55; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge">JK-TV · CASA JK</span>
+    <h1>Repositório de Listas CASA JK</h1>
+    <p>Cole a URL raiz deste site (ou de qualquer arquivo abaixo) no aplicativo <strong>CASA JK</strong> em <em>Adicionar Playlist &gt; M3U-Link</em>.</p>
+    <div class="list">
+      <a class="item" href="lista.m3u"><span>Lista Principal (Canais + Filmes + Rádios)</span><span class="tag">lista.m3u</span></a>
+      <a class="item" href="radios.json"><span>Catálogo de Rádios ao Vivo (JSON)</span><span class="tag">radios.json</span></a>
+      <a class="item" href="manifest.json"><span>Manifesto de Addon HTTP (Stremio)</span><span class="tag">manifest.json</span></a>
+    </div>
+  </div>
+</body>
+</html>

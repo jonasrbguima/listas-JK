@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="sample-tv-1" tvg-logo="" group-title="Canais Abertos",TV Exemplo HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="sample-movie-1" tvg-logo="" group-title="Filmes | Domínio Público",Big Buck Bunny (Demo)
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+#EXTINF:-1 tvg-id="radio-demo-1" tvg-logo="" group-title="Rádios Ao Vivo",Rádio Demo Lo-Fi
+https://streams.ilovemusic.de/iloveradio17.mp3
